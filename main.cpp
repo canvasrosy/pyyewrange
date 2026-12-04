@@ -59,11 +59,23 @@ void divisor_count() {
     (void)count;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int lunar_spruce();
-extern "C" void serene_prism();
-extern "C" void still_thorn();
-extern "C" void silver_vale();
-extern "C" void brisk_prism();
+extern "C" void sable_meadow();
+extern "C" void radiant_spruce();
 
 int main() {
     fibonacci_sum();
@@ -72,9 +84,9 @@ int main() {
     average_values();
     sort_small();
     divisor_count();
-    serene_prism();
-    still_thorn();
-    silver_vale();
-    brisk_prism();
+    count_multiples();
+    min_of_two();
+    sable_meadow();
+    radiant_spruce();
     return lunar_spruce();
 }
